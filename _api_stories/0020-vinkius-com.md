@@ -1,6 +1,6 @@
 ---
-title: International School Transition Planner MCP
-link: https://vinkius.com/en/ai-agent-connect/international-school-transition-planner
+title: Destination Neighborhood Settlement Plan MCP
+link: https://vinkius.com/en/ai-agent-connect/destination-neighborhood-settlement-plan
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com
