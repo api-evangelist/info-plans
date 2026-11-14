@@ -1,6 +1,6 @@
 ---
-title: Household Sleep Window Planner MCP
-link: https://vinkius.com/en/ai-agent-connect/household-sleep-window-planner
+title: Wellness Subscription Comparator MCP
+link: https://vinkius.com/en/ai-agent-connect/wellness-subscription-comparator
 published: '2026-10-08'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com

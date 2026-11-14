@@ -1,6 +1,6 @@
 ---
-title: Relocation Inventory Disposition Plan MCP
-link: https://vinkius.com/en/ai-agent-connect/relocation-inventory-disposition-plan
+title: Utility & Connectivity Activation Plan MCP
+link: https://vinkius.com/en/ai-agent-connect/utility-connectivity-activation-plan
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com

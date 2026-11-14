@@ -1,6 +1,6 @@
 ---
-title: Arrival Week Living Setup Plan MCP
-link: https://vinkius.com/en/ai-agent-connect/arrival-week-living-setup-plan
+title: Relocation Expense Planner MCP
+link: https://vinkius.com/en/ai-agent-connect/relocation-expense-planner
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com
