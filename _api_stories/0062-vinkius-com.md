@@ -1,7 +1,7 @@
 ---
-title: Hydration Purchase Planner MCP
-link: https://vinkius.com/en/ai-agent-connect/hydration-purchase-planner
-published: '2026-10-08'
+title: Pet Relocation Execution Plan MCP
+link: https://vinkius.com/en/ai-agent-connect/pet-relocation-execution-plan
+published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com
 domain: vinkius.com

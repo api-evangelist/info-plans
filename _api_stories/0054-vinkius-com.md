@@ -1,6 +1,6 @@
 ---
-title: International Packing Wave Plan MCP
-link: https://vinkius.com/en/ai-agent-connect/international-packing-wave-plan
+title: Relocation Expense Planner MCP
+link: https://vinkius.com/en/ai-agent-connect/relocation-expense-planner
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com
