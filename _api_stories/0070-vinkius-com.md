@@ -1,6 +1,6 @@
 ---
-title: Origin Home Exit Plan MCP
-link: https://vinkius.com/en/ai-agent-connect/origin-home-exit-plan
+title: Arrival Week Living Setup Plan MCP
+link: https://vinkius.com/en/ai-agent-connect/arrival-week-living-setup-plan
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com
