@@ -1,6 +1,6 @@
 ---
-title: Family Relocation Planner MCP
-link: https://vinkius.com/en/ai-agent-connect/family-relocation-planner
+title: Rental Application Preparation Plan MCP
+link: https://vinkius.com/en/ai-agent-connect/rental-application-preparation-plan
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com

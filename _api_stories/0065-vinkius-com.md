@@ -1,6 +1,6 @@
 ---
-title: Destination Banking Onboarding Plan MCP
-link: https://vinkius.com/en/ai-agent-connect/destination-banking-onboarding-plan
+title: Recurring Payment Migration Plan MCP
+link: https://vinkius.com/en/ai-agent-connect/recurring-payment-migration-plan
 published: '2026-10-12'
 provider: vinkius-com
 repo: https://github.com/api-evangelist/vinkius-com
